@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMittig/1185818338_2316242149_2249483062.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMittig/624642324_2844360058_339839250.mp4'

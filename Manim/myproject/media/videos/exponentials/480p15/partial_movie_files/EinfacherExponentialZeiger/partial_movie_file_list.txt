@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/1185818338_2898118346_223132457.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_2279138377_2463314258.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_2218760569_201428849.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_2242935777_1339354017.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_3772540977_3387819745.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_4217992463_3409785737.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_1355293187_1115889186.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EinfacherExponentialZeiger/624642324_2844360058_2325134718.mp4'

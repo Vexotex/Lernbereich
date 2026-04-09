@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/1185818338_1331480126_223132457.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_4217992463_2725628617.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_1838327358_2529360972.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_2075000645_2579586487.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_534778393_34789536.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_900044813_3605020483.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_1267067142_842195332.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_305293926_1606744191.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_2097147938_3075613791.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/EigenerMix/624642324_2844360058_3610421429.mp4'

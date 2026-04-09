@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMitFormel/1185818338_1381058438_223132457.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMitFormel/624642324_2279138377_3659564254.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMitFormel/624642324_4217992463_3617736139.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMitFormel/624642324_2316242149_1184162956.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/ExponentialZeigerMitFormel/624642324_2844360058_2369785574.mp4'

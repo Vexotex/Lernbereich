@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3529212410_1837038706_223132457.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_3003772654_3196687946.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_2074326426_3446722085.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_2938936043_2186317144.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_1385157058_2518887431.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_4173524399_2025581329.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_563498920_226104716.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_3211845273_3906417890.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/main/1080p60/partial_movie_files/BooleanOperations/3040924799_1665931101_527577830.mp4'

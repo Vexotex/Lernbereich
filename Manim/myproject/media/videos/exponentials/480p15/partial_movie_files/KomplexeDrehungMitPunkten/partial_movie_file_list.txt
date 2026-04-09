@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/KomplexeDrehungMitPunkten/1185818338_915885535_223132457.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/KomplexeDrehungMitPunkten/624642324_4233466198_1517469143.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/KomplexeDrehungMitPunkten/624642324_4217992463_4053521609.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/KomplexeDrehungMitPunkten/624642324_762409542_1989519760.mp4'
+file 'file:/home/vexotex/code/Lernbereich/Manim/myproject/media/videos/exponentials/480p15/partial_movie_files/KomplexeDrehungMitPunkten/624642324_2844360058_2438639444.mp4'
